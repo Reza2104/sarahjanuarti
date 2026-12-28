@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Sarah Januarti</title>
+  <meta name="description" content="Daftar tulisan singkat Sarah Januarti tentang pengalaman magang di Jepang dan kuliah Sastra Jepang di STBA-JIA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Langsung ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Sarah Januarti</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi utama">
+        <a class="nav-link" href="index.html">Beranda</a>
+        <a class="nav-link" href="profil.html">Profil</a>
+        <a class="nav-link" href="portofolio.html">Portofolio</a>
+        <a class="nav-link" href="blog.html" aria-current="page">Blog</a>
+        <a class="nav-link" href="kontak.html">Kontak</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+        <span>Menu</span>
+      </button>
+    </div>
+
+    <nav class="nav-mobile" id="mobile-nav" aria-label="Navigasi seluler" hidden>
+      <div class="container">
+        <ul class="nav-mobile-list">
+          <li><a class="nav-mobile-link" href="index.html"><span>Beranda</span><span class="nav-mobile-index">01</span></a></li>
+          <li><a class="nav-mobile-link" href="profil.html"><span>Profil</span><span class="nav-mobile-index">02</span></a></li>
+          <li><a class="nav-mobile-link" href="portofolio.html"><span>Portofolio</span><span class="nav-mobile-index">03</span></a></li>
+          <li><a class="nav-mobile-link" href="blog.html" aria-current="page"><span>Blog</span><span class="nav-mobile-index">04</span></a></li>
+          <li><a class="nav-mobile-link" href="kontak.html"><span>Kontak</span><span class="nav-mobile-index">05</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten-utama">
+    <section class="page-header">
+      <div class="container">
+        <div class="page-header-grid">
+          <div>
+            <div class="section-kicker">
+              <span class="section-num">04</span>
+              <span class="section-line" aria-hidden="true"></span>
+              <span>Halaman Blog</span>
+            </div>
+            <h1>Catatan dan Tulisan</h1>
+          </div>
+          <p class="page-lead">Dua tulisan pendek tentang rutinitas kerja selama magang di manufaktur Jepang serta pilihan melanjutkan kuliah Sastra Jepang di STBA-JIA.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-reveal>
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-buttons" role="group" aria-label="Filter topik tulisan">
+            <button type="button" class="filter-btn" data-blog-filter="semua" aria-pressed="true">Semua</button>
+            <button type="button" class="filter-btn" data-blog-filter="jepang" aria-pressed="false">Pengalaman Jepang</button>
+            <button type="button" class="filter-btn" data-blog-filter="pendidikan" aria-pressed="false">Pendidikan</button>
+          </div>
+          <p class="filter-status" id="blog-filter-status" aria-live="polite">Menampilkan 2 tulisan.</p>
+        </div>
+
+        <ol class="blog-catalog">
+          <li class="blog-entry" data-blog-category="jepang">
+            <span class="blog-entry-num">01</span>
+            <div class="blog-entry-body">
+              <div class="blog-entry-meta">
+                <span>Pengalaman Jepang</span>
+                <span>Desember 2026</span>
+                <span>3 menit baca</span>
+              </div>
+              <h2><a href="blog/budaya-kerja-dan-keselamatan-di-jepang.html">Hal yang saya pelajari dari rutinitas lini produksi di Jepang</a></h2>
+              <p>Selama magang sebagai operator produksi di PT. ICHIKOH, kebiasaan paling terasa justru hal yang terlihat kecil: memeriksa mesin sebelum mulai, memakai material secukupnya, dan memastikan area kerja selalu bersih sebelum pulang.</p>
+            </div>
+            <div class="blog-entry-action">
+              <a class="btn btn-subtle" href="blog/budaya-kerja-dan-keselamatan-di-jepang.html">Baca tulisan</a>
+            </div>
+          </li>
+
+          <li class="blog-entry" data-blog-category="pendidikan">
+            <span class="blog-entry-num">02</span>
+            <div class="blog-entry-body">
+              <div class="blog-entry-meta">
+                <span>Pendidikan</span>
+                <span>Desember 2026</span>
+                <span>3 menit baca</span>
+              </div>
+              <h2><a href="blog/dari-teknik-elektronika-ke-sastra-jepang.html">Dari Teknik Elektronika Industri ke kuliah Sastra Jepang</a></h2>
+              <p>Banyak yang bertanya kenapa lulusan SMK Teknik Elektronika Industri memilih Sastra Jepang di STBA-JIA. Jawabannya sederhana: setelah merasakan langsung tinggal dan bekerja di Jepang pada 2023-2024, saya ingin belajar bahasanya secara lebih utuh.</p>
+            </div>
+            <div class="blog-entry-action">
+              <a class="btn btn-subtle" href="blog/dari-teknik-elektronika-ke-sastra-jepang.html">Baca tulisan</a>
+            </div>
+          </li>
+        </ol>
+
+        <div class="empty-state" id="blog-empty-state" hidden>
+          <p>Belum ada tulisan pada kategori yang dipilih.</p>
+          <button type="button" class="btn btn-subtle" id="blog-reset-filter">Tampilkan semua tulisan</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Sarah Januarti</div>
+        <p class="footer-sub">Setu, Bekasi, Jawa Barat · STBA-JIA Sastra Jepang</p>
+      </div>
+      <ul class="footer-links" aria-label="Tautan bawah">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="portofolio.html">Portofolio</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+        <li><a href="mailto:sarahjanuarti11@gmail.com">Email</a></li>
+        <li><a href="https://www.instagram.com/sarah.januarti/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
